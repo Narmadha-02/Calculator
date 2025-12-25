@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="calculator.css">
+    <body>
+    <div class="calculator">
+        <h1 style="text-align:center;margin-left:70px">CALCULATOR</h1>
+        <input type="text" id="display" class="display" placeholder="Enter the Number" style=" margin-left:4px;height:20px ;width:334px"><br><br>
+         <div>
+            <button class="button" onclick="appendDigit('0')" style=" height:50px;width:80px;">0</button>
+            <button class="button" onclick="appendDigit('1')" style=" height:50px;width:80px;">1</button>
+        <div class="e">     <button class="button" onclick="appendDigit('2')" style=" height:50px;width:80px;margin-top:-60px;margin-left:200px;margin-top:-50px">2</button> </div>
+         <div class="a">   <button class="button" onclick="appendDigit('3')" style="margin-top:-60px;height:50px;width:80px;">3</button>
+           
+        </div>
+ </div>
+  <div>
+            <button class="button" onclick="appendDigit('4')" style=" height:50px;width:80px;">4</button>
+            <button class="button" onclick="appendDigit('5')"style=" height:50px;width:80px;">5</button>
+           <div class="f">  <button class="button" onclick="appendDigit('6')"style=" height:50px;width:80px;">6</button>
+           <div class="b">  <button class="button" onclick="appendDigit('7')"style=" height:50px;width:80px;">7</button>
+            </div>
+        </div>
+        <div>
+           <button class="button" onclick="appendDigit('8')"style=" height:50px;width:80px;">8</button>
+            <button class="button" onclick="appendDigit('9')"style=" height:50px;width:80px;">9</button>
+           <div class="g">  <button class="button" onclick="appendOperator('+')"style=" height:50px;width:80px;">+</button>
+          <div class="c">   <button class="button" onclick="appendOperator('-')"style=" height:50px;width:80px;">-</button>
+        </div>
+       </div>
+ 
+        <div>
+                <button class="button" onclick="appendOperator('*')"style=" height:50px;width:80px;">*</button>
+                <button class="button" onclick="appendOperator('/')"style=" height:50px;width:80px;">/</button>
+            
+          <div class="h">   <button class="button" onclick="deleteDigit()"style=" height:50px;width:80px;">DEL</button>
+          <div class="d">      <button class="button" onclick="calculate()"style=" height:50px;width:80px;">=</button>
+          </div>
+        </div>
+        <div>
+            <button class="button" onclick="clearDisplay()" type="button" style="width: 360px;">AC</button>
+        </div>
+    </div>
+<script src="calculator.js"></script>
+</body>
+</html>
